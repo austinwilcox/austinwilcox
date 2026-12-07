@@ -1,6 +1,6 @@
 # Hey, I'm Austin 👋
 
-Software developer, Linux enthusiast, open source advocate, and Vim power user.
+Software developer, Linux enthusiast, open source advocate, keyboard builder and Vim power user.
 
 ## 🛠️ Projects
 
@@ -21,3 +21,8 @@ Software developer, Linux enthusiast, open source advocate, and Vim power user.
 - **[Vim docs update](https://github.com/beekeeper-studio/beekeeper-studio/pull/4050)**: documentation for Vim mode
 - **[Relative line numbers in Vim mode](https://github.com/beekeeper-studio/beekeeper-studio/pull/4844)**: `set relativenumber` support
 - **[Hellfire theme](https://github.com/beekeeper-studio/beekeeper-studio-plugins/pull/16)**: added the Hellfire theme to the plugins repo. Rip and Tear!
+
+## Current Daily Driver keyboard
+![Dactyl Manuform 5x6](https://github.com/austinwilcox/keyboards/assets/IMG_8096.jpg)
+
+- In early 2021 I 3d printed and handwired a 5x6 Dactyl Manuform using a Colemak DH keyboard layout. This has been my daily driver board ever since and I love it!
