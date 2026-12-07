@@ -23,6 +23,7 @@ Software developer, Linux enthusiast, open source advocate, keyboard builder and
 - **[Hellfire theme](https://github.com/beekeeper-studio/beekeeper-studio-plugins/pull/16)**: added the Hellfire theme to the plugins repo. Rip and Tear!
 
 ## Current Daily Driver keyboard
-![Dactyl Manuform 5x6](https://github.com/austinwilcox/keyboards/assets/IMG_8096.jpg)
+![Dactyl Manuform 5x6](https://github.com/austinwilcox/keyboards/blob/main/assets/IMG_8096.jpeg)
+
 
 - In early 2021 I 3d printed and handwired a 5x6 Dactyl Manuform using a Colemak DH keyboard layout. This has been my daily driver board ever since and I love it!
