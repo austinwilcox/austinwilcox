@@ -1,2 +1,23 @@
-![](https://github-readme-stats.vercel.app/api?username=austinwilcox&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=austinwilcox&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+# Hey, I'm Austin 👋
+
+Software developer, Linux enthusiast, open source advocate, and Vim power user.
+
+## 🛠️ Projects
+
+| Project | Description |
+| --- | --- |
+| [**keyboards**](https://github.com/austinwilcox/keyboards) | Handwired (3d printed) keyboards running QMK firmware. |
+| [**disconnected**](https://github.com/austinwilcox/disconnected) | A simple tmux session creator. Define a session once and get your whole workspace back with a single command. |
+
+## 🐝 Beekeeper Studio Contributions
+
+[Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) is an open source SQL editor and database manager. I've been contributing since 2023, mostly bringing a proper Vim experience to the query editor:
+
+- **[Vim keybindings in the editor](https://github.com/beekeeper-studio/beekeeper-studio/pull/1533)**: added Vim mode to the SQL editor
+- **[`.vimrc` support](https://github.com/beekeeper-studio/beekeeper-studio/pull/1670)**: load your own Vim config into Beekeeper
+- **[Improved `.vimrc` parsing](https://github.com/beekeeper-studio/beekeeper-studio/pull/1879)**: more robust handling of user configs
+- **[Removed Esc → cancel query keybind](https://github.com/beekeeper-studio/beekeeper-studio/pull/1717)**: so Esc works the way Vim users expect
+- **[Fixed Vim quit](https://github.com/beekeeper-studio/beekeeper-studio/pull/1934)**: `:q` behaves correctly
+- **[Vim docs update](https://github.com/beekeeper-studio/beekeeper-studio/pull/4050)**: documentation for Vim mode
+- **[Relative line numbers in Vim mode](https://github.com/beekeeper-studio/beekeeper-studio/pull/4844)**: `set relativenumber` support
+- **[Hellfire theme](https://github.com/beekeeper-studio/beekeeper-studio-plugins/pull/16)**: added the Hellfire theme to the plugins repo. Rip and Tear!
